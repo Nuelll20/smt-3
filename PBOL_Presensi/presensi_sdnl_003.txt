@@ -1,0 +1,10 @@
+#MK;SDNL
+#DOSEN;J.B Wawan, Msc
+#NIP;003
+#PERTEMUAN;7
+Michael Angelo;245314003;Hadir;Hadir;Hadir;Hadir;Hadir;Hadir;Sakit
+Carolus Kengki;245314006;Hadir;Hadir;Hadir;Izin;Sakit;Hadir;Hadir
+Lukas Indra Christiawan;245314016;Hadir;Hadir;Hadir;Hadir;Hadir;Hadir;Absen
+Paulus Seta;245314018;Hadir;Hadir;Sakit;Sakit;Absen;Hadir;Hadir
+Alexander William;245314014;Sakit;Sakit;Hadir;Absen;Hadir;Izin;Hadir
+Arya;245314005;Hadir;Hadir;Hadir;Hadir;Hadir;Hadir;Hadir

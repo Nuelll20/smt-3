@@ -1,0 +1,6 @@
+Nama Matakuliah: SDNL
+Dosen          : J.B Wawan, Msc
+Mahasiswa:
+Nama                 NIM         H1  H2  H3  H4  H5  H6  H7  | Kehadiran%
+Michael Angelo       245314003   H  H  T  T  H  H  H  | 71.43%
+Carolus Kengki       245314006   H  T  T  H  H  T  T  | 42.86%

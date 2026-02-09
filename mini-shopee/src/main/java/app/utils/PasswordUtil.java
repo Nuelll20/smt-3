@@ -1,0 +1,23 @@
+package app.utils;
+
+import java.security.MessageDigest;
+import java.nio.charset.StandardCharsets;
+
+/**
+ * PasswordUtil — util sederhana untuk hashing password dengan SHA-256.
+ * Catatan: untuk produksi sebaiknya gunakan bcrypt/argon2.
+ */
+public class PasswordUtil {
+    public static String hash(String raw) {
+        try {
+            MessageDigest md = MessageDigest.getInstance("SHA-256");
+            byte[] digest = md.digest(raw.getBytes(StandardCharsets.UTF_8));
+            StringBuilder sb = new StringBuilder();
+            for (byte b : digest)
+                sb.append(String.format("%02x", b));
+            return sb.toString();
+        } catch (Exception e) {
+            throw new RuntimeException("Gagal hash password", e);
+        }
+    }
+}

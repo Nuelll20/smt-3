@@ -1,0 +1,9 @@
+#MK;Aljabar Linear
+#DOSEN;Eko Hari Parmadi
+#NIP;002
+#PERTEMUAN;7
+Michael Angelo;245314003;Hadir;Hadir;Hadir;Izin;Sakit;Hadir;Hadir
+Carolus Kengki;245314006;Sakit;Sakit;Hadir;Hadir;Hadir;Izin;Hadir
+Lukas Indra Christiawan;245314016;Hadir;Sakit;Hadir;Hadir;Hadir;Hadir;Hadir
+Paulus Seta;245314018;Absen;Absen;Absen;Sakit;Hadir;Hadir;Hadir
+Alexander William;245314014;Hadir;Hadir;Hadir;Hadir;Hadir;Hadir;Hadir
